@@ -1,1 +1,0 @@
-I test the whistler wave and Brio and Wu shock tests for the project.
