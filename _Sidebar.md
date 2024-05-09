@@ -1,4 +1,3 @@
-## Getting Started
-* [Getting Started with Kingfisher]
-* [Install Kingfisher]
-* [Cheat Sheet]
+## Tests
+* [whistler wave]
+* [Brio and Wu shock]
