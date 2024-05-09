@@ -1,3 +1,3 @@
 ## Tests
-* [whistler wave]
-* [Brio and Wu shock]
+* whistler wave(https://github.com/ASTRX470/final-project-Chun-Yen-Hsu.wiki.git)
+* Brio and Wu shock
